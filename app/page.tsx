@@ -47,8 +47,8 @@ export default function LandingPage() {
 
             {/* Subheadline */}
             <p className="text-lg sm:text-xl text-slate-600 max-w-2xl mx-auto mb-10 animate-slide-up animate-delay-100">
-              Connect healthtech companies with vetted experienced nurses for paid advisory calls. 
-              Get authentic clinical insights that shape better products.
+              Connecting healthtech companies with vetted nurses for expert clinical advisory engagements. 
+              Get authentic insights that shape better products.
             </p>
 
             {/* CTA Buttons */}
