@@ -34,10 +34,18 @@ export default function LandingPage() {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-24 lg:pt-24 lg:pb-32">
           <div className="text-center max-w-4xl mx-auto">
             {/* Badge */}
-            <div className="inline-flex items-center gap-2 px-4 py-2 bg-white rounded-full border border-clinical-200 shadow-sm mb-8 animate-fade-in">
+            <div className="inline-flex items-center gap-2 px-4 py-2 bg-white rounded-full border border-clinical-200 shadow-sm mb-4 animate-fade-in">
               <Sparkles className="w-4 h-4 text-clinical-600" />
               <span className="text-sm font-medium text-clinical-700">Vetted Tier 2-3 Nurses (3+ Years)</span>
             </div>
+            {/* Live build contact */}
+<p className="text-sm font-bold text-[#8B0000] mb-8 animate-fade-in">
+  To learn more about the LIVE build, email us at{' '}
+  <a href="mailto:support@thebossynurse.com" className="underline underline-offset-2 hover:opacity-80">
+    support@thebossynurse.com
+  </a>
+  .
+</p>
 
             {/* Headline */}
             <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl text-slate-900 leading-tight mb-6 animate-slide-up">
